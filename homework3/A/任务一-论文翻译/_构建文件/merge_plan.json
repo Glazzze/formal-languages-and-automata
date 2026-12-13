@@ -1,0 +1,59 @@
+{
+  "out": "../A Biologically Plausible Parser-中文译文-合并稿.docx",
+  "base": "../摘要与第1-2节第7节中文译文-廖敏佳.docx",
+  "cover": "../封面-合并用.docx",
+  "page_break": true,
+  "replace": {
+    "预备命令": "前置命令"
+  },
+  "parts": [
+    {
+      "file": "../摘要与第1-2节第7节中文译文-廖敏佳.docx",
+      "start": "Abstract 摘要",
+      "stop": "7 Conclusion"
+    },
+    {
+      "file": "../../../B/任务一-论文翻译/第3节与第5节中文译文-刘倪羽晗.docx",
+      "start": "3  集合演算",
+      "stop": "5  实验"
+    },
+    {
+      "file": "../../../C/task-1-translation/第4节与第8节中文译文-黄爱心.docx",
+      "start": "4 The Parser",
+      "stop": "8 Details of the experiment"
+    },
+    {
+      "file": "../../../B/任务一-论文翻译/第3节与第5节中文译文-刘倪羽晗.docx",
+      "start": "5  实验",
+      "stop": "附："
+    },
+    {
+      "file": "../../../D*/*.docx",
+      "start": "/^6\\s/",
+      "stop": "/^7\\s/",
+      "normalize": true
+    },
+    {
+      "file": "../摘要与第1-2节第7节中文译文-廖敏佳.docx",
+      "start": "7 Conclusion",
+      "stop": "附：",
+      "page_break": false
+    },
+    {
+      "file": "../../../C/task-1-translation/第4节与第8节中文译文-黄爱心.docx",
+      "start": "8 Details of the experiment",
+      "stop": "附：",
+      "page_break": false
+    },
+    {
+      "file": "../末尾-致谢与参考文献.docx",
+      "start": "/^致谢$/",
+      "stop": "/^参考文献$/",
+      "page_break": false
+    },
+    {
+      "file": "../末尾-致谢与参考文献.docx",
+      "start": "/^参考文献$/"
+    }
+  ]
+}
